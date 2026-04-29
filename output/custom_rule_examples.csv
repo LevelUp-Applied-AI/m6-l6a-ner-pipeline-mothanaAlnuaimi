@@ -1,0 +1,16 @@
+mode,doc_id,entity_text,label,start_char,end_char,sentence
+before,5,Paris Agreement,AGREEMENT,191,206,"UNFCCC Executive Secretary Simon Stiell addressed delegates at the Bonn Climate Change Conference in June 2024, emphasizing that current nationally determined contributions fall short of the Paris Agreement targets."
+before,7,Paris Agreement,AGREEMENT,362,377,The summit highlighted a growing divide between developed and developing nations on the pace of decarbonization and the scale of climate finance required to meet the goals of the Paris Agreement.
+before,10,Paris Agreement,AGREEMENT,225,240,"The bilateral talks produced a joint statement reaffirming both nations' commitment to the Paris Agreement and announcing cooperative efforts on methane reduction, deforestation, and clean energy deployment."
+before,47,COP26,CLIMATE_EVENT,274,279,"Prime Minister Narendra Modi announced the targets at COP26 in Glasgow in November 2021, alongside a net-zero target of 2070."
+before,190,COP26,CLIMATE_EVENT,39,44,"The Global Methane Pledge, launched at COP26 in Glasgow, has been signed by over 150 countries committing to reduce methane emissions by 30% below 2020 levels by 2030."
+after,47,COP26,CLIMATE_EVENT,274,279,"Prime Minister Narendra Modi announced the targets at COP26 in Glasgow in November 2021, alongside a net-zero target of 2070."
+before,48,COP27,CLIMATE_EVENT,41,46,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationalized at COP28, received initial pledges totaling $792 million."
+before,2,COP28,CLIMATE_EVENT,3,8,"At COP28 in Dubai, over 190 nations agreed to transition away from fossil fuels in energy systems."
+before,10,COP28,CLIMATE_EVENT,395,400,The statement was seen as a positive signal ahead of COP28.
+before,48,COP28,CLIMATE_EVENT,89,94,"The Loss and Damage Fund, established at COP27 in Sharm el-Sheikh and operationalized at COP28, received initial pledges totaling $792 million."
+before,170,Global Stocktake,CLIMATE_EVENT,4,20,"The Global Stocktake at COP28, the first comprehensive assessment of progress under the Paris Agreement, found that the world is not on track to meet any of the agreement's long-term goals."
+before,5,NDCs,POLICY,269,273,He called for enhanced ambition in the next round of NDCs due by February 2025 and stressed the importance of loss and damage financing for developing nations.
+before,71,NDCs,POLICY,192,196,"Full implementation of all conditional and unconditional NDCs would reduce this to 2.0 degrees, still above the Paris Agreement goal."
+after,5,NDCs,POLICY,269,273,He called for enhanced ambition in the next round of NDCs due by February 2025 and stressed the importance of loss and damage financing for developing nations.
+before,1,Sixth Assessment Report,REPORT,22,45,"The IPCC released its Sixth Assessment Report in March 2023, warning that global temperatures could exceed 1.5 degrees Celsius above pre-industrial levels by 2030."
