@@ -1,0 +1,4 @@
+mode,true_positive,false_positive,false_negative,precision,recall,f1
+base,44,850,24,0.0492,0.6471,0.0915
+before,44,842,24,0.0497,0.6471,0.0922
+after,44,850,24,0.0492,0.6471,0.0915
